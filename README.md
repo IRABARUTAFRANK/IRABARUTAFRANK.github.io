@@ -1,6 +1,6 @@
 # Personal Learning Portfolio
 
-A beginner portfolio made with HTML and CSS only. All pages use the shared `style.css` file. The site does not use JavaScript.
+A beginner portfolio made with HTML and CSS only. Shared styles are in `css/base.css`, and each page has its own CSS file in the same folder. The site does not use JavaScript.
 
 ## Preview locally
 

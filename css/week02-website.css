@@ -1,0 +1,17 @@
+.website-section {
+  padding: 16px;
+  border: 1px solid #d5d9dd;
+  background-color: #fafbfc;
+}
+
+.website-section h2 {
+  margin-top: 0;
+}
+
+.website-section li {
+  margin-bottom: 8px;
+}
+
+.website-section pre {
+  border-left: 3px solid #7894ad;
+}

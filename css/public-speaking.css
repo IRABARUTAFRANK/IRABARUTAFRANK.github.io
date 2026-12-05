@@ -1,0 +1,26 @@
+.session-card {
+  margin-top: 20px;
+  padding: 18px;
+  border: 1px solid #cbd4dc;
+  border-left: 4px solid #24476b;
+  background-color: #f5f7f8;
+}
+
+.session-card h3 {
+  margin-top: 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #cbd4dc;
+}
+
+.session-card p {
+  margin: 12px 0;
+}
+
+.speech-section {
+  padding: 16px;
+  background-color: #eaf0f5;
+}
+
+.speech-section h2 {
+  margin-top: 0;
+}

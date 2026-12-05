@@ -1,0 +1,40 @@
+.about-intro {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 20px;
+  background-color: #eaf0f5;
+}
+
+.about-intro h2 {
+  margin-top: 0;
+}
+
+.about-intro .profile-photo {
+  width: 220px;
+}
+
+.about-section {
+  padding: 16px;
+  border: 1px solid #d5d9dd;
+  background-color: #fafbfc;
+}
+
+.about-section h2 {
+  margin-top: 0;
+}
+
+.about-section li {
+  margin-bottom: 6px;
+}
+
+@media (max-width: 600px) {
+  .about-intro {
+    display: block;
+    padding: 16px;
+  }
+
+  .about-intro .profile-photo {
+    margin-bottom: 12px;
+  }
+}

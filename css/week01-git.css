@@ -1,0 +1,25 @@
+.git-section {
+  padding: 16px;
+  border: 1px solid #d5d9dd;
+  background-color: #fafbfc;
+}
+
+.git-section h2 {
+  margin-top: 0;
+}
+
+.git-section li {
+  margin-bottom: 8px;
+}
+
+.git-section pre {
+  border-left: 3px solid #7894ad;
+}
+
+.screenshot-placeholder {
+  margin: 12px 0;
+  padding: 24px 12px;
+  border: 1px dashed #7b8791;
+  background-color: #f3f5f7;
+  text-align: center;
+}
