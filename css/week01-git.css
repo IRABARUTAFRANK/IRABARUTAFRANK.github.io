@@ -16,10 +16,24 @@
   border-left: 3px solid #7894ad;
 }
 
-.screenshot-placeholder {
-  margin: 12px 0;
-  padding: 24px 12px;
-  border: 1px dashed #7b8791;
-  background-color: #f3f5f7;
-  text-align: center;
+.evidence {
+  margin: 16px 0;
+  padding: 10px;
+  border: 1px solid #d5d9dd;
+  background-color: #ffffff;
+}
+
+.evidence img {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid #d5d9dd;
+}
+
+.evidence figcaption {
+  margin-top: 8px;
+  color: #444444;
+  font-size: 14px;
 }

@@ -29,68 +29,72 @@
 
     <section class="git-section">
       <h2>The assignment</h2>
-      <p>Create a GitHub account and repository, configure Git, connect with an SSH key, and push project files to GitHub.</p>
+      <p>Set up Git and GitHub, connect securely with SSH, and publish the portfolio repository.</p>
     </section>
 
     <section class="git-section">
-      <h2>What I did</h2>
-      <ol>
-        <li>Created a GitHub account and chose a username.</li>
-        <li>Installed Git and checked that it was available.</li>
-        <li>Set my name and email for Git commits.</li>
-        <li>Created an SSH key and added its public key to GitHub.</li>
-        <li>Tested the SSH connection to GitHub.</li>
-        <li>Created a public repository, cloned it, added files, and pushed a commit.</li>
-      </ol>
+      <h2>Account and repository</h2>
+      <p><strong>GitHub username:</strong> IRABARUTAFRANK</p>
+      <p><strong>Repository:</strong> IRABARUTAFRANK.github.io</p>
+      <p>I used the public repository for this portfolio. The SSH login and connection test are shown below.</p>
     </section>
 
     <section class="git-section">
-      <h2>Commands I used</h2>
-      <p>Replace the example name, email, and username with your own details before running the commands.</p>
-      <h3>Check and configure Git</h3>
-      <pre><code>git --version
-git config --global user.name "Your Name"
-git config --global user.email "your.email@example.com"
+      <h2>Git identity</h2>
+      <p>Set your commit name and the email address connected to your GitHub account. Do not put a password, token, SSH private key, or passphrase on this page.</p>
+      <pre><code>git config --global user.name "IRABARUTA Frank"
+git config --global user.email "your-github-email@example.com"
 git config --global --list</code></pre>
+      <p>Replace the example email with the address configured in your own GitHub account.</p>
+    </section>
 
-      <h3>Create and test an SSH key</h3>
-      <pre><code>ssh-keygen -t ed25519 -C "your.email@example.com"
-Get-Content $env:USERPROFILE\.ssh\id_ed25519.pub
-ssh -T git@github.com</code></pre>
+    <section class="git-section">
+      <h2>GitHub CLI login and SSH key</h2>
+      <p>I started GitHub CLI login in PowerShell and selected GitHub.com, browser login, SSH, and the option to generate a new SSH key. I entered the key passphrase in the terminal; it is not shown or published here.</p>
+      <pre><code>gh auth login</code></pre>
+      <figure class="evidence">
+        <img src="../images/assignments/github-cli-ssh-setup.png" alt="PowerShell showing GitHub CLI login options and the SSH key passphrase prompt">
+        <figcaption>GitHub CLI login and SSH key setup in PowerShell.</figcaption>
+      </figure>
+    </section>
 
-      <h3>Clone and publish the repository</h3>
-      <pre><code>git clone git@github.com:yourusername/yourusername.github.io.git
-cd yourusername.github.io
+    <section class="git-section">
+      <h2>Test the SSH connection</h2>
+      <p>On the first connection, SSH asked whether to trust GitHub's host key. I typed yes. GitHub then confirmed authentication for my account.</p>
+      <pre><code>ssh -T git@github.com</code></pre>
+      <p>The successful response was:</p>
+      <pre><code>Hi IRABARUTAFRANK! You've successfully authenticated, but GitHub does not provide shell access.</code></pre>
+      <figure class="evidence">
+        <img src="../images/assignments/ssh-connection-success.png" alt="PowerShell showing a successful SSH connection to GitHub for IRABARUTAFRANK">
+        <figcaption>SSH connection test completed successfully.</figcaption>
+      </figure>
+    </section>
+
+    <section class="git-section">
+      <h2>Clone, commit, and push</h2>
+      <pre><code>git clone git@github.com:IRABARUTAFRANK/IRABARUTAFRANK.github.io.git
+cd IRABARUTAFRANK.github.io
 git add .
-git commit -m "Create portfolio website"
-git branch -M main
+git commit -m "Update portfolio"
 git push -u origin main
 git log --oneline</code></pre>
     </section>
 
-    <section class="git-section screenshot-section">
-      <h2>Screenshot evidence</h2>
-      <p>Add resized screenshots of your GitHub SSH settings and your Git commit history. Keep each image under 300 kB.</p>
-      <div class="screenshot-placeholder">Add a screenshot of your GitHub SSH settings here.</div>
-      <div class="screenshot-placeholder">Add a screenshot of git log --oneline here.</div>
-    </section>
-
     <section class="git-section">
-      <h2>Problems and solutions</h2>
-      <p>Describe a real problem you had. Explain what you saw, what you tried, and the fix that worked.</p>
+      <h2>Problem and solution</h2>
+      <p>The first SSH connection asked me to confirm GitHub's host key. I entered yes, and the connection then succeeded. The message that GitHub does not provide shell access is expected after a successful SSH test.</p>
     </section>
 
     <section class="git-section">
       <h2>What I learned</h2>
-      <p>Write a short reflection about how Git, GitHub, and SSH work together.</p>
+      <p>GitHub CLI helped me sign in and create an SSH key. The SSH test confirmed that my computer could authenticate with GitHub without putting my passphrase in the website.</p>
     </section>
 
     <section class="git-section">
-      <h2>Files and references</h2>
+      <h2>References</h2>
       <ul>
-        <li>Git documentation at git-scm.com/docs.</li>
-        <li>GitHub documentation about SSH keys.</li>
-        <li>Add the names of people or tutorials that helped you.</li>
+        <li><a href="https://cli.github.com/manual/gh_auth_login">GitHub CLI login documentation</a></li>
+        <li><a href="https://docs.github.com/authentication/connecting-to-github-with-ssh/testing-your-ssh-connection">GitHub SSH connection test</a></li>
       </ul>
     </section>
   </main>
