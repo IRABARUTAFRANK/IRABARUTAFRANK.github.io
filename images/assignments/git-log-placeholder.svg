@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">Git log screenshot placeholder</title>
+  <desc id="desc">A terminal-style placeholder for a screenshot of the git log oneline command.</desc>
+  <rect width="960" height="600" rx="12" fill="#17233c"/>
+  <circle cx="42" cy="42" r="10" fill="#cda967"/>
+  <circle cx="72" cy="42" r="10" fill="#68728a"/>
+  <circle cx="102" cy="42" r="10" fill="#68728a"/>
+  <rect x="36" y="82" width="888" height="1" fill="#68728a"/>
+  <text x="52" y="136" fill="#e6c98b" font-family="Consolas, monospace" font-size="24">PS C:\Portfolio&gt; git log --oneline</text>
+  <text x="52" y="190" fill="#f8f7f2" font-family="Consolas, monospace" font-size="22">a1b2c3d Publish complete portfolio pages</text>
+  <text x="52" y="232" fill="#d9dde6" font-family="Consolas, monospace" font-size="22">d4e5f6g Create portfolio website</text>
+  <text x="52" y="274" fill="#d9dde6" font-family="Consolas, monospace" font-size="22">g7h8i9j Initial commit</text>
+  <rect x="52" y="330" width="856" height="160" rx="8" fill="#1d2b48" stroke="#68728a"/>
+  <text x="76" y="372" fill="#e6c98b" font-family="Segoe UI, Arial" font-size="18" font-weight="700">Replace this image</text>
+  <text x="76" y="410" fill="#d9dde6" font-family="Segoe UI, Arial" font-size="17">with a real screenshot of your commit history.</text>
+  <text x="52" y="550" fill="#68728a" font-family="Segoe UI, Arial" font-size="15">Keep the screenshot under 300 kB.</text>
+</svg>

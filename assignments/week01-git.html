@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Git and GitHub | IRABARUTA Frank</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="../index.html"><span class="brand-mark">IF</span><span>IRABARUTA Frank</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><span class="sr-only">Toggle menu</span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="../index.html">Home</a><a href="../about.html">About</a>
+        <a class="active" href="week01-git.html">Git &amp; GitHub</a><a href="week01-editor.html">Code editor</a>
+        <a href="week02-website.html">Building this site</a><a href="../public-speaking.html">Public speaking</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <header class="page-header shell">
+      <p class="eyebrow">Assignment 01 · Task 1</p>
+      <h1>Git &amp; <em>GitHub.</em></h1>
+      <p class="page-summary">This page explains how to install Git, connect to GitHub securely, create a portfolio repository and publish the first commit.</p>
+    </header>
+
+    <div class="shell assignment-layout">
+      <aside class="toc" aria-label="Page contents">
+        <p>On this page</p>
+        <a href="#what-i-did">What I did</a>
+        <a href="#commands">Commands</a>
+        <a href="#proof">Proof</a>
+        <a href="#problems">Problems</a>
+        <a href="#learned">What I learned</a>
+        <a href="#references">References</a>
+      </aside>
+
+      <article class="assignment-content">
+        <section id="assignment">
+          <h2>The assignment</h2>
+          <p>Create a GitHub account and a public repository named <code>yourusername.github.io</code>, configure Git locally, add an SSH key and publish a project through the command line.</p>
+        </section>
+
+        <section id="what-i-did">
+          <h2>What I did</h2>
+          <ol>
+            <li>Created a GitHub account and selected a professional username suitable for a public portfolio address.</li>
+            <li>Installed Git and confirmed the installation by checking its version.</li>
+            <li>Configured my global identity with my name and the email connected to my GitHub account.</li>
+            <li>Generated an SSH key and added the public key to GitHub under SSH and GPG keys.</li>
+            <li>Tested the SSH connection and created a public <code>username.github.io</code> repository.</li>
+            <li>Cloned the repository, added the portfolio files, committed the work and pushed it to <code>main</code>.</li>
+          </ol>
+
+          <h3>Account and repository setup</h3>
+          <p>On GitHub, I created the account and repository without a template, because the portfolio would be maintained locally. The repository visibility was set to <strong>Public</strong>.</p>
+        </section>
+
+        <section id="commands">
+          <h2>Commands used</h2>
+          <p>Run these commands from PowerShell or Terminal. Replace the placeholder values before using them.</p>
+
+          <h3>Check and configure Git</h3>
+          <pre class="code-block"><code>git --version
+git config --global user.name "Your Name"
+git config --global user.email "your.email@example.com"
+git config --global --list</code></pre>
+
+          <h3>Create and add an SSH key</h3>
+          <pre class="code-block"><code>ssh-keygen -t ed25519 -C "your.email@example.com"
+Get-Content $env:USERPROFILE\.ssh\id_ed25519.pub
+ssh -T git@github.com</code></pre>
+          <p><strong>On macOS/Linux,</strong> the last command can also be used in the same way; the public key may be copied with <code>cat ~/.ssh/id_ed25519.pub</code>.</p>
+
+          <h3>Create and publish the repository</h3>
+          <pre class="code-block"><code>git clone git@github.com:yourusername/yourusername.github.io.git
+cd yourusername.github.io
+git add .
+git commit -m "Create portfolio website"
+git branch -M main
+git push -u origin main
+git log --oneline</code></pre>
+        </section>
+
+        <section id="proof">
+          <h2>Proof and screenshots</h2>
+          <p>Add the screenshots below before submission. Keep each image at 300 kB or less and add its filename and caption.</p>
+          <div class="proof-grid">
+            <figure class="proof">
+              <img src="../images/assignments/git-settings-placeholder.svg" alt="Placeholder for a screenshot of GitHub SSH settings">
+              <figcaption>GitHub SSH settings — replace with a resized screenshot.</figcaption>
+            </figure>
+            <figure class="proof">
+              <img src="../images/assignments/git-log-placeholder.svg" alt="Placeholder for a screenshot of git log --oneline">
+              <figcaption>Commit history — replace with a screenshot of <code>git log --oneline</code>.</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section id="problems">
+          <h2>Problems and how I solved them</h2>
+          <p><strong>Example problem:</strong> The first SSH test could not authenticate because GitHub could not find the public key.</p>
+          <ol>
+            <li>Confirmed that <code>id_ed25519.pub</code> existed.</li>
+            <li>Copied the complete public-key line into GitHub under <strong>Settings → SSH and GPG keys → New SSH key</strong>.</li>
+            <li>Retried <code>ssh -T git@github.com</code> and accepted the GitHub host fingerprint.</li>
+          </ol>
+          <p><strong>Replace this example with the real problem you experienced and the exact fix you used.</strong></p>
+        </section>
+
+        <section id="learned">
+          <h2>What I learned</h2>
+          <p>Write a short reflection in your own words. Explain how the local repository, remote repository and SSH authentication fit together, and why clear commit messages and daily commits are useful.</p>
+        </section>
+
+        <section id="references">
+          <h2>Files and references</h2>
+          <ul>
+            <li>GitHub documentation: “Generating a new SSH key” and “Testing your SSH connection.”</li>
+            <li>Git documentation: <code>git-scm.com/docs</code>.</li>
+            <li>Add the name of any person or tutorial that helped you.</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><p>© <span data-year></span> IRABARUTA Frank</p><p>Assignment 01 · Git &amp; GitHub</p></div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

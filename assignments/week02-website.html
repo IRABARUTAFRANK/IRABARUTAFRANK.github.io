@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport": content="width=device-width, initial-scale=1">
+  <title>Building this Website | IRABARUTA Frank</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="Main navigation">
+      <a class="brand" href="../index.html"><span class="brand-mark">IF</span><span>IRABARUTA Frank</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><span class="sr-only">Toggle menu</span></button>
+      <div class="nav-links" id="nav-links">
+        <a href="../index.html">Home</a><a href="../about.html">About</a>
+        <a href="week01-git.html">Git &amp; GitHub</a><a href="week01-editor.html">Code editor</a>
+        <a class="active" href="week02-website.html">Building this site</a><a href="../public-speaking.html">Public speaking</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <header class="page-header shell">
+      <p class="eyebrow">Assignment 01 · Task 3</p>
+      <h1>Building this <em>website.</em></h1>
+      <p class="page-summary">The site is hand-written with HTML and CSS so the structure and design remain transparent and easy to understand.</p>
+    </header>
+
+    <div class="shell assignment-layout">
+      <aside class="toc" aria-label="Page contents">
+        <p>On this page</p>
+        <a href="#what-i-did">What I did</a>
+        <a href="#structure">Structure</a>
+        <a href="#publishing">Publishing</a>
+        <a href="#group-review">Group review</a>
+        <a href="#problems">Problems</a>
+        <a href="#learned">What I learned</a>
+        <a href="#references">References</a>
+      </aside>
+
+      <article class="assignment-content">
+        <section id="assignment">
+          <h2>The assignment</h2>
+          <p>Build the required portfolio pages in HTML and CSS, organise them clearly, publish with GitHub Pages and complete the team review.</p>
+        </section>
+
+        <section id="what-i-did">
+          <h2>What I did</h2>
+          <ol>
+            <li>Planned a shared folder structure for the home page, general pages and assignment pages.</li>
+            <li>Created the menu first so all required destinations had a clear place in the site.</li>
+            <li>Built the home and About pages, then the assignment and public-speaking pages.</li>
+            <li>Added a responsive stylesheet for desktop and mobile layouts.</li>
+            <li>Reduced and resized all photographs before adding them to the repository.</li>
+            <li>Tested the pages locally, deployed through GitHub Pages and checked the public URL.</li>
+          </ol>
+        </section>
+
+        <section id="structure">
+          <h2>How the site is organised</h2>
+          <pre class="code-block"><code>yourusername.github.io/
+├── index.html
+├── about.html
+├── public-speaking.html
+├── style.css
+├── script.js
+├── assignments/
+│   ├── week01-git.html
+│   ├── week01-editor.html
+│   └── week02-website.html
+└── images/
+    ├── Frank.png
+    └── assignments/
+        ├── git-settings-placeholder.svg
+        ├── git-log-placeholder.svg
+        └── editor-placeholder.svg</code></pre>
+          <p>Hand-written HTML was chosen because it makes the relationship between semantic elements, CSS and published pages easy to see. It is also the smallest setup for a first personal documentation website.</p>
+        </section>
+
+        <section id="publishing">
+          <h2>Publishing with GitHub Pages</h2>
+          <ol>
+            <li>Committed and pushed all website files to the <code>main</code> branch.</li>
+            <li>Opened the repository on GitHub and selected <strong>Settings → Pages</strong>.</li>
+            <li>Under <strong>Build and deployment</strong>, chose <strong>Deploy from a branch</strong>.</li>
+            <li>Selected the <code>main</code> branch and the <code>/ (root)</code> folder.</li>
+            <li>Saved and waited for the Pages deployment to complete.</li>
+            <li>Checked the live address and tested every menu link.</li>
+          </ol>
+          <pre class="code-block"><code>git add .
+git commit -m "Publish complete portfolio pages"
+git push
+</code></pre>
+        </section>
+
+        <section id="group-review">
+          <h2>Peer and team review</h2>
+          <p><strong>Teammates reviewed:</strong> Add the names of the two people whose websites you reviewed.</p>
+          <p><strong>Feedback received:</strong> Record what was clear, what was missing or confusing, and what teammates suggested. Then list the changes you made.</p>
+          <div class="callout">
+            <div><p class="eyebrow">To complete</p><h2>Review notes</h2></div>
+            <p>Replace this block with your real review details and explain how the feedback improved the site.</p>
+          </div>
+        </section>
+
+        <section id="problems">
+          <h2>Problems and how I solved them</h2>
+          <p>Document at least one real issue, for example an image that did not load, a broken relative link in an assignment page, a CSS layout problem or a GitHub Pages deployment delay.</p>
+          <ol>
+            <li>State the error or confusing result.</li>
+            <li>Explain how you found the cause.</li>
+            <li>Paste the command or code change that fixed it.</li>
+            <li>Describe how you verified the result.</li>
+          </ol>
+        </section>
+
+        <section id="learned">
+          <h2>What I learned</h2>
+          <p>Reflect on planning, responsive CSS, relative links, image optimisation and deployment. Name one improvement you will make next, such as a real profile photo, stronger copy or a contact section.</p>
+        </section>
+
+        <section id="references">
+          <h2>Files and references</h2>
+          <ul>
+            <li>GitHub Pages documentation: <code>docs.github.com/pages</code>.</li>
+            <li>MDN HTML and CSS documentation: <code>developer.mozilla.org</code>.</li>
+            <li>Add every tutorial, template or person you used.</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><p>© <span data-year></span> IRABARUTA Frank</p><p>Assignment 01 · Building this website</p></div></footer>
+  <script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+  <title id="title">VS Code workspace screenshot placeholder</title>
+  <desc id="desc">A visual placeholder showing a code editor layout where a real VS Code screenshot should be inserted.</desc>
+  <rect width="960" height="600" rx="12" fill="#202840"/>
+  <rect x="0" y="0" width="70" height="600" fill="#17233c"/>
+  <rect x="70" y="0" width="220" height="600" fill="#242f4b"/>
+  <rect x="290" y="0" width="670" height="48" fill="#1b2540"/>
+  <rect x="290" y="48" width="670" height="552" fill="#11182b"/>
+  <circle cx="26" cy="50" r="8" fill="#cda967"/>
+  <rect x="18" y="90" width="34" height="34" rx="4" fill="#68728a"/>
+  <rect x="18" y="144" width="34" height="34" rx="4" fill="#68728a"/>
+  <rect x="18" y="198" width="34" height="34" rx="4" fill="#68728a"/>
+  <text x="94" y="44" fill="#f8f7f2" font-family="Segoe UI, Arial" font-size="16">EXPLORER</text>
+  <text x="94" y="94" fill="#d9dde6" font-family="Segoe UI, Arial" font-size="15">PORTFOLIO</text>
+  <text x="112" y="130" fill="#d9dde6" font-family="Segoe UI, Arial" font-size="15">▸ assignments</text>
+  <text x="112" y="164" fill="#d9dde6" font-family="Segoe UI, Arial" font-size="15">▸ images</text>
+  <text x="112" y="198" fill="#d9dde6" font-family="Segoe UI, Arial" font-size="15">index.html</text>
+  <text x="112" y="232" fill="#d9dde6" font-family="Segoe UI, Arial" font-size="15">style.css</text>
+  <text x="328" y="76" fill="#68728a" font-family="Consolas, monospace" font-size="15">index.html ×</text>
+  <text x="328" y="130" fill="#cda967" font-family="Consolas, monospace" font-size="17">&lt;!doctype html&gt;</text>
+  <text x="328" y="164" fill="#d9dde6" font-family="Consolas, monospace" font-size="17">&lt;main&gt;</text>
+  <text x="328" y="198" fill="#d9dde6" font-family="Consolas, monospace" font-size="17">  &lt;h1&gt;Your Name&lt;/h1&gt;</text>
+  <text x="328" y="232" fill="#d9dde6" font-family="Consolas, monospace" font-size="17">&lt;/main&gt;</text>
+  <rect x="328" y="290" width="590" height="260" rx="8" fill="#1b2540" stroke="#68728a"/>
+  <text x="354" y="340" fill="#e6c98b" font-family="Segoe UI, Arial" font-size="20" font-weight="700">Replace this placeholder</text>
+  <text x="354" y="382" fill="#d9dde6" font-family="Segoe UI, Arial" font-size="17">with a screenshot of your VS Code workspace.</text>
+  <text x="354" y="420" fill="#68728a" font-family="Segoe UI, Arial" font-size="16">Show the open site, repository folder and terminal or Live Server.</text>
+</svg>
