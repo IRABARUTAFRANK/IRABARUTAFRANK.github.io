@@ -3,61 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About | IRABARUTA Frank</title>
+  <title>About - IRABARUTA Frank</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="index.html"><span class="brand-mark">IF</span><span>IRABARUTA Frank</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><span class="sr-only">Toggle menu</span></button>
-      <div class="nav-links" id="nav-links">
-        <a href="index.html">Home</a><a class="active" href="about.html">About</a>
-        <a href="assignments/week01-git.html">Git &amp; GitHub</a><a href="assignments/week01-editor.html">Code editor</a>
-        <a href="assignments/week02-website.html">Building this site</a><a href="public-speaking.html">Public speaking</a>
-      </div>
-    </nav>
+  <header>
+    <div class="container">
+      <h1><a href="index.html">IRABARUTA Frank</a></h1>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="assignments/week01-git.html">Git and GitHub</a></li>
+          <li><a href="assignments/week01-editor.html">Code editor</a></li>
+          <li><a href="assignments/week02-website.html">Building this website</a></li>
+          <li><a href="public-speaking.html">Public speaking</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <header class="page-header shell">
-      <p class="eyebrow">About</p>
-      <h1>Hello, I’m <em>IRABARUTA Frank.</em></h1>
-    </header>
+  <main class="container">
+    <h2>About me</h2>
+    <img class="profile-photo" src="images/Frank.png" alt="Portrait of IRABARUTA Frank">
+    <p>Replace this paragraph with your story, where you come from, what you are studying, and why you joined this programme.</p>
 
-    <section class="shell about-layout">
-      <figure class="about-photo">
-        <img src="images/Frank.png" alt="Portrait of IRABARUTA Frank">
-      </figure>
-      <div class="about-copy">
-        <p class="lead">Replace this introduction with your story: where you come from, what you are studying, and why you joined this programme.</p>
-        <div class="two-column">
-          <div>
-            <h2>Background</h2>
-            <p>Add a short paragraph about your education, experience and the experiences that shaped your interests.</p>
-          </div>
-          <div>
-            <h2>Programme goals</h2>
-            <p>Explain what you hope to learn and how you plan to use the skills in this programme.</p>
-          </div>
-        </div>
-      </div>
+    <section>
+      <h2>My background and studies</h2>
+      <p>Add information about your education, experience, and the things that have shaped your interests.</p>
     </section>
 
-    <section class="shell section">
-      <div class="section-heading">
-        <div><p class="eyebrow">At a glance</p><h2>My interests &amp; skills</h2></div>
-      </div>
-      <div class="tag-grid" aria-label="Skills and interests">
-        <div class="tag-card"><span>01</span><h3>HTML &amp; CSS</h3><p>Add the level you are currently comfortable with.</p></div>
-        <div class="tag-card"><span>02</span><h3>Git &amp; GitHub</h3><p>Track changes and publish project work.</p></div>
-        <div class="tag-card"><span>03</span><h3>Communication</h3><p>Add a public speaking or teamwork interest.</p></div>
-        <div class="tag-card"><span>04</span><h3>Personal interests</h3><p>Replace this with a topic you enjoy beyond technology.</p></div>
-      </div>
+    <section>
+      <h2>My skills and interests</h2>
+      <ul>
+        <li>Add a skill you are learning.</li>
+        <li>Add an interest you enjoy.</li>
+        <li>Add a skill you want to improve.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>My goals for the programme</h2>
+      <p>Explain what you hope to learn and how you plan to use these skills.</p>
     </section>
   </main>
 
-  <footer class="footer"><div class="shell footer-inner"><p>© <span data-year></span> IRABARUTA Frank</p><p>Built with HTML &amp; CSS</p></div></footer>
-  <script src="script.js"></script>
+  <footer>
+    <div class="container">
+      <p>IRABARUTA Frank</p>
+      <p>About page</p>
+    </div>
+  </footer>
 </body>
 </html>

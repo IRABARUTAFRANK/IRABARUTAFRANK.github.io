@@ -1,10 +1,10 @@
 # Personal Learning Portfolio
 
-A hand-written HTML and CSS portfolio for documenting Git, GitHub, code editor setup, website development and Toastmasters participation.
+A beginner portfolio made with HTML and CSS only. All pages use the shared `style.css` file. The site does not use JavaScript.
 
 ## Preview locally
 
-Open `index.html` directly, or run the Live Server extension in VS Code and open the repository as a folder.
+Open `index.html` in a browser, or use the Live Server extension in VS Code.
 
 ## Before publishing
 

@@ -3,112 +3,85 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Code Editor | IRABARUTA Frank</title>
+  <title>Code Editor - IRABARUTA Frank</title>
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="../index.html"><span class="brand-mark">IF</span><span>IRABARUTA Frank</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><span class="sr-only">Toggle menu</span></button>
-      <div class="nav-links" id="nav-links">
-        <a href="../index.html">Home</a><a href="../about.html">About</a>
-        <a href="week01-git.html">Git &amp; GitHub</a><a class="active" href="week01-editor.html">Code editor</a>
-        <a href="week02-website.html">Building this site</a><a href="../public-speaking.html">Public speaking</a>
-      </div>
-    </nav>
+  <header>
+    <div class="container">
+      <h1><a href="../index.html">IRABARUTA Frank</a></h1>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="week01-git.html">Git and GitHub</a></li>
+          <li><a href="week01-editor.html" aria-current="page">Code editor</a></li>
+          <li><a href="week02-website.html">Building this website</a></li>
+          <li><a href="../public-speaking.html">Public speaking</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <header class="page-header shell">
-      <p class="eyebrow">Assignment 01 · Task 2</p>
-      <h1>Code <em>editor setup.</em></h1>
-      <p class="page-summary">Visual Studio Code is recommended because it combines editing, terminal access, Git support and live preview in one workspace.</p>
-    </header>
+  <main class="container">
+    <h2>Code editor setup</h2>
 
-    <div class="shell assignment-layout">
-      <aside class="toc" aria-label="Page contents">
-        <p>On this page</p>
-        <a href="#what-i-did">What I did</a>
-        <a href="#setup">Setup</a>
-        <a href="#proof">Proof</a>
-        <a href="#problems">Problems</a>
-        <a href="#learned">What I learned</a>
-        <a href="#references">References</a>
-      </aside>
+    <section>
+      <h2>The assignment</h2>
+      <p>Install a code editor, open the repository, preview the website, and make a commit using the editor's Source Control panel.</p>
+    </section>
 
-      <article class="assignment-content">
-        <section id="assignment">
-          <h2>The assignment</h2>
-          <p>Install a code editor, open the portfolio repository in it, use useful extensions, preview changes and make at least one commit through the Source Control panel.</p>
-        </section>
+    <section>
+      <h2>What I did</h2>
+      <ol>
+        <li>Downloaded and installed Visual Studio Code.</li>
+        <li>Opened my portfolio folder using File, then Open Folder.</li>
+        <li>Opened the built-in terminal from the Terminal menu.</li>
+        <li>Installed the Live Server extension to preview the website.</li>
+        <li>Used Source Control to stage and commit a change.</li>
+      </ol>
+    </section>
 
-        <section id="what-i-did">
-          <h2>What I did</h2>
-          <ol>
-            <li>Downloaded and installed Visual Studio Code for Windows.</li>
-            <li>Opened the cloned <code>yourusername.github.io</code> folder through <strong>File → Open Folder</strong>.</li>
-            <li>Opened the built-in terminal with <strong>Terminal → New Terminal</strong>.</li>
-            <li>Installed Live Server and used it to open the portfolio in a local browser.</li>
-            <li>Changed files while Live Server was running and checked that the browser refreshed.</li>
-            <li>Used the Source Control panel to stage, write a commit message and commit at least once.</li>
-          </ol>
-        </section>
+    <section>
+      <h2>Extensions I used</h2>
+      <ul>
+        <li>Live Server opens a local preview of the website.</li>
+        <li>HTML CSS Support provides suggestions while editing.</li>
+      </ul>
+      <p>List only the extensions you installed and explain why you used each one.</p>
+    </section>
 
-        <section id="setup">
-          <h2>Setup details</h2>
-          <h3>Recommended extensions</h3>
-          <ul>
-            <li><strong>Live Server</strong> — opens the site locally and reloads it after file changes.</li>
-            <li><strong>HTML CSS Support</strong> — improves HTML and CSS suggestions.</li>
-            <li><strong>Prettier</strong> — optional formatting tool; it can keep the HTML and CSS consistent.</li>
-          </ul>
-          <h3>Useful VS Code settings</h3>
-          <pre class="code-block"><code>Editor: Format on Save
-Explorer: Confirm Delete
-Files: Auto Save — afterDelay
-Terminal: Default Profile — PowerShell</code></pre>
-          <p>Document the actual settings and extensions you used. If you chose a different editor, explain which alternative you chose and why.</p>
-        </section>
+    <section>
+      <h2>Screenshot evidence</h2>
+      <p>Add a resized screenshot showing your VS Code workspace and the website open. Keep the image under 300 kB.</p>
+      <div class="screenshot-placeholder">Add a screenshot of your VS Code workspace here.</div>
+    </section>
 
-        <section id="proof">
-          <h2>Proof and screenshots</h2>
-          <p>Replace this placeholder with a resized screenshot that shows the repository folder, open HTML or CSS file, live preview and the relevant VS Code panel.</p>
-          <figure class="proof">
-            <img src="../images/assignments/editor-placeholder.svg" alt="Placeholder for the VS Code workspace screenshot">
-            <figcaption>My VS Code workspace — replace with a screenshot smaller than 300 kB.</figcaption>
-          </figure>
-        </section>
+    <section>
+      <h2>Problems and solutions</h2>
+      <p>Describe a real problem you had while setting up or using the editor, and explain how you fixed it.</p>
+    </section>
 
-        <section id="problems">
-          <h2>Problems and how I solved them</h2>
-          <p><strong>Example problem:</strong> Live Server opened the wrong folder.</p>
-          <ol>
-            <li>Closed VS Code and reopened the repository folder directly.</li>
-            <li>Opened <code>index.html</code> and selected <strong>Open with Live Server</strong>.</li>
-            <li>Confirmed the address began with <code>127.0.0.1</code> or <code>localhost</code>.</li>
-          </ol>
-          <p><strong>Replace this example with a real issue and the exact solution you used.</strong></p>
-        </section>
+    <section>
+      <h2>What I learned</h2>
+      <p>Write a short reflection about using the editor, terminal, preview, and Source Control.</p>
+    </section>
 
-        <section id="learned">
-          <h2>What I learned</h2>
-          <p>Reflect on how integrated tools made editing and committing more efficient. Mention one VS Code feature you now understand and one keyboard shortcut or workflow you plan to keep using.</p>
-        </section>
-
-        <section id="references">
-          <h2>Files and references</h2>
-          <ul>
-            <li>Visual Studio Code documentation: <code>code.visualstudio.com/docs</code>.</li>
-            <li>Live Server extension documentation or link from the Extensions Marketplace.</li>
-            <li>Add the name of anyone or tutorial that helped you.</li>
-          </ul>
-        </section>
-      </article>
-    </div>
+    <section>
+      <h2>Files and references</h2>
+      <ul>
+        <li>Visual Studio Code documentation at code.visualstudio.com/docs.</li>
+        <li>Live Server extension page in the Visual Studio Code Marketplace.</li>
+        <li>Add the names of people or tutorials that helped you.</li>
+      </ul>
+    </section>
   </main>
 
-  <footer class="footer"><div class="shell footer-inner"><p>© <span data-year></span> IRABARUTA Frank</p><p>Assignment 01 · Code editor</p></div></footer>
-  <script src="../script.js"></script>
+  <footer>
+    <div class="container">
+      <p>IRABARUTA Frank</p>
+      <p>Code editor assignment</p>
+    </div>
+  </footer>
 </body>
 </html>

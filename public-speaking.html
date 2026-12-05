@@ -3,60 +3,49 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Public Speaking | IRABARUTA Frank</title>
+  <title>Public Speaking - IRABARUTA Frank</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="index.html"><span class="brand-mark">IF</span><span>IRABARUTA Frank</span></a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span><span class="sr-only">Toggle menu</span></button>
-      <div class="nav-links" id="nav-links">
-        <a href="index.html">Home</a><a href="about.html">About</a>
-        <a href="assignments/week01-git.html">Git &amp; GitHub</a><a href="assignments/week01-editor.html">Code editor</a>
-        <a href="assignments/week02-website.html">Building this site</a><a class="active" href="public-speaking.html">Public speaking</a>
-      </div>
-    </nav>
+  <header>
+    <div class="container">
+      <h1><a href="index.html">IRABARUTA Frank</a></h1>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="assignments/week01-git.html">Git and GitHub</a></li>
+          <li><a href="assignments/week01-editor.html">Code editor</a></li>
+          <li><a href="assignments/week02-website.html">Building this website</a></li>
+          <li><a href="public-speaking.html" aria-current="page">Public speaking</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <header class="page-header shell">
-      <p class="eyebrow">Toastmasters log</p>
-      <h1>Public speaking <em>practice.</em></h1>
-      <p class="page-summary">One entry for every session, written within two days and kept newest first.</p>
-    </header>
+  <main class="container">
+    <h2>Public speaking practice</h2>
+    <p>Add one entry for each Toastmasters session. Put the newest entry first.</p>
 
-    <article class="shell session-log">
-      <section class="session-entry">
-        <div class="session-meta">
-          <p class="session-date">Session date</p>
-          <p>Example entry</p>
-        </div>
-        <div class="session-content">
-          <div class="session-label">What was taught</div>
-          <p>Summarise the lesson or theme introduced during the session.</p>
-          <div class="session-label">Role and activity</div>
-          <p>State your role—speaker, Table Topics speaker, timer, Ah-Counter, grammarian or evaluator—and what you did.</p>
-          <div class="session-label">Feedback received</div>
-          <blockquote>Replace this with specific feedback you received. Include both a strength and a clear area to improve.</blockquote>
-          <div class="session-label">My next step</div>
-          <p><strong>Before the next session:</strong> Practise one measurable action, such as pausing after key points or maintaining eye contact.</p>
-        </div>
-      </section>
+    <article class="session">
+      <h3>Session date: add date</h3>
+      <p><strong>What was taught:</strong> Write the main lesson or theme from the session.</p>
+      <p><strong>My role:</strong> Write your role and what you did.</p>
+      <p><strong>Feedback:</strong> Write the feedback you received.</p>
+      <p><strong>My next step:</strong> Write one thing you will practise before the next session.</p>
     </article>
 
-    <section class="shell section">
-      <div class="callout">
-        <div>
-          <p class="eyebrow">Ice Breaker</p>
-          <h2>Speech record</h2>
-        </div>
-        <p>If you delivered the Ice Breaker during this period, publish the outline and the evaluator’s feedback here. Otherwise, keep this section as “to be completed” and update it after the speech.</p>
-      </div>
+    <section>
+      <h2>Ice Breaker speech</h2>
+      <p>If you delivered your Ice Breaker, add the speech outline and the evaluation you received here.</p>
     </section>
   </main>
 
-  <footer class="footer"><div class="shell footer-inner"><p>© <span data-year></span> IRABARUTA Frank</p><p>Toastmasters reflection journal</p></div></footer>
-  <script src="script.js"></script>
+  <footer>
+    <div class="container">
+      <p>IRABARUTA Frank</p>
+      <p>Public speaking notes</p>
+    </div>
+  </footer>
 </body>
 </html>
